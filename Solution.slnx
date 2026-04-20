@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TCP_Client_Desktop/TCP_Client_Desktop.csproj" />
+  <Project Path="TCP_Server_Desktop/TCP_Server_Desktop.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
+</Solution>
